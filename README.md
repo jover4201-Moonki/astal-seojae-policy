@@ -6,6 +6,7 @@ Astal 서재의 Google 로그인 화면(브랜딩)에 등록할 공개 안내 �
 - `privacy.html` — 개인정보처리방침
 - `terms.html` — 이용약관
 - `style.css` — 공용 스타일
+- `favicon.svg` — 사이트 아이콘
 
 공개 주소: https://jover4201-moonki.github.io/astal-seojae-policy/
 
